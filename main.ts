@@ -7,5 +7,5 @@ if (!fs.existsSync(outputDir)) {
 }
 
 // Revised to be more "typing dots" oriented and definitely a one-liner.
-const line = "dots.";
+const line = "...";
 fs.writeFileSync(path.join(outputDir, 'entry.txt'), line, 'utf-8');
